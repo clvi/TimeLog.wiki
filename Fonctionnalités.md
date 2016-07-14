@@ -1,6 +1,8 @@
 # Ecran principal : saisie des temps par jour
 
-Tickets liés : #1 et #2.
+## Saisie des heures
+
+Ticket lié : #1.
 
 L'écran principal permet:
 
@@ -20,6 +22,10 @@ Lors de la saisie des différents jalons, des heures par défaut sont proposées
 * Début de la pause de midi : 12h00
 * Fin de la pause de midi : 13h00
 * Départ : 18h00
+
+## Calcul du temps de travail
+
+Ticket lié : #2.
 
 On trouve également sur cet écran le total d'heures de travail de la journée. 
 
