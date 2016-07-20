@@ -25,7 +25,7 @@ Lors de la saisie des différents jalons, des heures par défaut sont proposées
 
 ## Calcul du temps de travail
 
-Ticket lié : #2.
+Tickets liés : #2 et #5.
 
 On trouve également sur cet écran le total d'heures de travail de la journée. 
 
@@ -37,11 +37,15 @@ Les règles de calcul du total sont les suivantes (appliquées dans cet ordre) :
 
 2. ou si seules les heures d'Arrivée et Départ sont saisies : `Total = heure de Départ - heure d'Arrivée - 1 heure`
 
-3. ou si on est en train de manipuler le jour courant, que l'heure d'Arrivée est saisie et que l'heure courante est inférieure à 13h : `Total = heure courante - heure d'Arrivée`
+3. ou si seules les heures d'Arrivée et de Début de pause de midi sont saisies : `Total = heure de Début de pause de midi - heure d'Arrivée`
 
-4. ou si on est en train de manipuler le jour courant, que l'heure d'Arrivée est saisie et que l'heure courante est supérieure ou égale à 13h : `Total = heure courant - heure d'Arrivée - 1 heure`
+4. ou si les heures d'Arrivée, de Début de pause de midi, un jalon de l'après-midi sont saisies et qu'on ne manipule *pas* le jour courant : `Total = heure de Début de pause de midi - heure d'Arrivée` (le jalon de l'après-midi est ignoré)
 
-5. ou si on est en train de manipuler le jour courant, que seule l'heure de départ est manquante et que l'heure courante est supérieure à l'heure de Fin de pause de midi : `Total = (heure de Début de pause de midi - heure d'Arrivée) + (heure courante - heure de Fin de pause de midi)`
+5. ou si on est en train de manipuler le jour courant, que l'heure d'Arrivée est saisie et que l'heure courante est inférieure à 13h : `Total = heure courante - heure d'Arrivée`
+
+6. ou si on est en train de manipuler le jour courant, que l'heure d'Arrivée est saisie et que l'heure courante est supérieure ou égale à 13h : `Total = heure courant - heure d'Arrivée - 1 heure`
+
+7. ou si on est en train de manipuler le jour courant, que seule l'heure de départ est manquante et que l'heure courante est supérieure à l'heure de Fin de pause de midi : `Total = (heure de Début de pause de midi - heure d'Arrivée) + (heure courante - heure de Fin de pause de midi)`
 
 Le temps de 1 heure retranché dans les règles 2 et 4 correspond à la durée standard de la pause repas.
 
