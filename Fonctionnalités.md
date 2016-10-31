@@ -12,6 +12,8 @@ L'écran principal permet:
 
 Lorsque des données ont déjà été enregistrées pour la date choisie, elles sont rechargées et affichées. Il est alors possible de les modifier.
 
+Une notification éphémère permet à l'utilisateur de savoir lorsque ses données ont été enregistrées avec succès.
+
 La date est affichée au format dd/MM/yyyy, et les heures au format hh:mm.
 
 Lors des différentes étapes de saisie et d'enregistrement, si certaines des heures saisies ne sont pas cohérentes (par exemple si la date de retour de la pause de midi est ultérieure à la date de Début de cette même pause), un message d'erreur est affiché et les dates posant problème sont mises en évidence.
@@ -53,4 +55,10 @@ Dans tous les autres cas, le calcul sera impossible, on affichera alors un total
 
 Le total est affiché au même format que les autres heures de l'écran : hh:mm.
 
+## Calcul du temps de travail de la semaine en cours
 
+L'écran principal affiche également le temps travaillé depuis le lundi précédent, incluant le temps de travail du jour courant si celui-ci peut être calculé. 
+
+Si le jour courant est un lundi, le temps travaillé depuis le début de la semaine est égal du temps de travail du jour courant.
+
+Si le temps de travail d'un ou plusieurs jours précédents n'a pas pu être calculé à cause de valeurs de jalons incohérentes, alors le temps de travail de la semaine affiché correspond au temps du jour courant.
